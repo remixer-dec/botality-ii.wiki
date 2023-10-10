@@ -7,4 +7,5 @@
 
 ### Starting the bot
 If you want to use webui + api, run it with `python dashboard.py`, otherwise run the bot with `python bot.py`.  
-You can continue configuring the bot in the webui.
+You can continue configuring the bot in the webui.  
+By default, the ui will be running on http://localhost:7007
