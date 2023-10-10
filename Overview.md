@@ -1,1 +1,1 @@
-![Project architecture](https://i.imgur.com/SqAOy7U.png)
+![Project architecture](https://i.imgur.com/A9WatIR.png)
